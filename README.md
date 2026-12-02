@@ -91,3 +91,8 @@ cast call 0x9325c94B05f17AF1060F5667639aFb9C8e217037 \
 * **Zero Off-Chain Infrastructure:** Fully autonomous cross-chain execution using Reactive Network's `ISystemContract` event subscriptions and RVM callbacks.
 * **100% On-Chain SVG & Metadata:** `DynamicBadgeNFT` dynamically renders tier badges, XP progress, and quest counts directly inside `tokenURI` without IPFS or external servers.
 * **Soulbound Non-Transferable Pass:** Overrides ERC-721 transfer approvals/transfers so quest reputation stays bound to the player's wallet.
+
+---
+
+## Repository
+* **GitHub:** https://github.com/christianlloydcasicas-lab/crossquest-omni
