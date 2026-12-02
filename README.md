@@ -10,7 +10,7 @@
 ┌───────────────────────────┐      1. QuestCompleted(player, questId, xp)       ┌────────────────────────────────────┐
 │     Unichain Sepolia      │ ────────────────────────────────────────────────▶ │     Reactive Network (Lasna)       │
 │     (Chain ID: 1301)      │                                                   │                                    │
-│  QuestRegistry.sol        │                                                   │  BadgeReactive.sol                 │
+│  QuestEmitter.sol        │                                                   │  BadgeReactive.sol                 │
 │  completeQuest(uint8)     │                                                   │  • Subscribes to Unichain logs     │
 └───────────────────────────┘                                                   │  • Executes react() in RVM         │
                                                                                 │  • Emits Callback(84532, ...)      │
